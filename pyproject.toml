@@ -56,6 +56,7 @@ oshock = "minuteman.cpg.cli_oblique_shock:main"
 rayleigh= "minuteman.cpg.cli_rayleigh:main"
 shock-standoff = "minuteman.cpg.cli_shock_shape:main"
 nshock-eq = "minuteman.eq.cli_normal_shock:main"
+yplus = "minuteman.cli_yplus:main"
 
 [project.urls]
 homepage = "https://github.com/jmag722/minuteman"
